@@ -1,0 +1,14 @@
+Name,Weight (kg),Height (cm),BMI,Category,Timestamp
+Alice,68,165,24.98,Normal weight,2025-06-10 08:45:00
+Bob,85,180,26.23,Overweight,2025-06-15 12:30:00
+Charlie,72,175,23.51,Normal weight,2025-06-20 14:20:00
+Diana,54,160,21.09,Normal weight,2025-06-25 16:10:00
+Ethan,90,170,31.14,Obesity,2025-06-28 09:55:00
+Alice,58.0,170.0,20.07,Normal weight,2025-07-30 18:56:24
+Alice,70.0,160.0,27.34,Overweight,2025-07-30 18:56:38
+Alice,72.0,160.0,28.12,Overweight,2025-07-30 19:03:12
+Subhrank,72.0,160.0,28.12,Overweight,2025-07-30 19:09:03
+Alice,72.0,160.0,28.12,Overweight,2025-07-30 19:09:17
+Jitender,83.0,170.0,28.72,Overweight,2025-08-03 11:38:56
+Alice,83.0,170.0,28.72,Overweight,2025-08-03 11:39:13
+Alice,83.0,170.0,28.72,Overweight,2025-08-03 11:40:27
